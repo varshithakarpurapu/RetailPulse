@@ -132,20 +132,20 @@ The Streamlit dashboard provides:
 - Total orders
 - Average order value
 - Unique customers
-![RevenueReport](image-2.png)
+![RevenueReport](assets/RevenueReport.png)
 - Monthly revenue trends
-![Monthly Revenue Report](image-3.png)
+![Monthly Revenue Report](assets/Monthly_Report.png)
 - Top products by revenue
-![ProductPerformance](image-4.png)
+![ProductPerformance](assets/Product_perf.png)
 - Customer spending analysis
 - Customer distribution by state
-![Customer Analysis](image-5.png)
+![Customer Analysis](assets/cust_analysis.png)
 - Seller performance analysis
-![SellerPerformace](image-6.png)
+![SellerPerformace](assets/Seller_Perf.png)
 - Interactive month filtering
-![Interactive Month Filter](image-7.png)
+![Interactive Month Filter](assets/Montly_Filter.png)
 - Downloadable business reports in CSV format
-![Download reports](image-8.png)
+![Download reports](assets/Download_Reports.png)
 
 ## Project Structure
 
